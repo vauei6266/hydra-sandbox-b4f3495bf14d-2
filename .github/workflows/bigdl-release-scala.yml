@@ -9,7 +9,7 @@ permissions:
 
 jobs:
   bigdl-release-scala:
-    runs-on: [self-hosted, Bree]
+    runs-on: ubuntu-latest
     # if: ${{ github.actor == 'Le-Zheng' }}
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3

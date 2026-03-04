@@ -181,7 +181,7 @@ jobs:
           --eval_data_path ${DATA_PATH} \
           --qtype ${{ matrix.precision }}
         
-      - uses: actions/upload-artifact@v3
+      - uses: actions/upload-artifact@v4
         with:
           name: ceval_results
           path:
@@ -219,7 +219,7 @@ jobs:
       - name: Set artifact file path
         run: echo "ARTIFACT_PATH=results/results_${{ needs.set-matrix.outputs.date }}.csv" >> $GITHUB_ENV
 
-      - uses: actions/upload-artifact@v3
+      - uses: actions/upload-artifact@v4
         with:
           name: results_${{ needs.set-matrix.outputs.date }}
           path: ${{ env.ARTIFACT_PATH }}
@@ -227,7 +227,7 @@ jobs:
   llm-ceval-html:
     if: ${{github.event_name == 'schedule' || github.event_name == 'pull_request'}}
     needs: [set-matrix, llm-c-evaluation, llm-ceval-summary]
-    runs-on: ["self-hosted", "llm", "accuracy1", "accuracy-nightly"]
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
       - name: Set up Python 3.9

@@ -43,7 +43,7 @@ jobs:
 
   PPML-Occlum-k8s-ExampleTests:
     if: ${{ github.event.schedule || github.event.inputs.artifact == 'PPML-Occlum-k8s-ExampleTests' || github.event.inputs.artifact == 'all' }}
-    runs-on: [self-hosted, Vilvarin]
+    runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -73,7 +73,7 @@ jobs:
 
   PPML-Occlum-EDMM-k8s-ExampleTests:
     if: ${{ github.event.inputs.artifact == 'PPML-Occlum-EDMM-k8s-ExampleTests'}}
-    runs-on: [self-hosted, EDMM]
+    runs-on: ubuntu-latest
 
     steps:
       - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -103,7 +103,7 @@ jobs:
 
   PPML-Spark-K8S-Example-On-Gramine:
     if: ${{ github.event.schedule || github.event.inputs.artifact == 'PPML-Spark-K8S-Example-On-Gramine' || github.event.inputs.artifact == 'all' }}
-    runs-on: [self-hosted, Vilvarin]
+    runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -137,7 +137,7 @@ jobs:
 
   PPML-Spark-K8S-SimpleQuery-On-Gramine:
     if: ${{ github.event.schedule || github.event.inputs.artifact == 'PPML-Spark-K8S-SimpleQuery-On-Gramine' || github.event.inputs.artifact == 'all' }}
-    runs-on: [self-hosted, Vilvarin]
+    runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -171,7 +171,7 @@ jobs:
 
   PPML-Spark-PySpark-Local-Sql-UT-On-Gramine:
     if: ${{ github.event.schedule || github.event.inputs.artifact == 'PPML-Spark-PySpark-Local-Sql-UT-On-Gramine' || github.event.inputs.artifact == 'all' }}
-    runs-on: [self-hosted, SGX, Wilwarin]
+    runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
     - name: Set up JDK8
@@ -204,7 +204,7 @@ jobs:
 
   PPML-Spark-K8S-TPC-H-On-Gramine:
     if: ${{ github.event.schedule || github.event.inputs.artifact == 'PPML-Spark-K8S-TPC-H-On-Gramine' || github.event.inputs.artifact == 'all' }}
-    runs-on: [self-hosted, Vilvarin]
+    runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
     - name: Set up JDK8
@@ -237,7 +237,7 @@ jobs:
 
   PPML-Spark-K8S-TPC-DS-On-Gramine:
     if: ${{ github.event.schedule || github.event.inputs.artifact == 'PPML-Spark-K8S-TPC-DS-On-Gramine' || github.event.inputs.artifact == 'all' }}
-    runs-on: [self-hosted, Vilvarin]
+    runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
     - name: Set up JDK8
@@ -271,7 +271,7 @@ jobs:
 
   PPML-spark-Local-Example-Tests-on-Gramine:
     if: ${{ github.event.schedule || github.event.inputs.artifact == 'PPML-spark-Local-Example-Tests-on-Gramine' || github.event.inputs.artifact == 'all' }} 
-    runs-on: [self-hosted, SGX, Wilwarin]
+    runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3

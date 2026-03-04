@@ -25,7 +25,7 @@ permissions:
 
 jobs:
   bigdl-release-tf-math-python-pypi:
-    runs-on: [self-hosted, ubuntu-20.04-lts, Bree-core]
+    runs-on: ubuntu-latest
     
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3

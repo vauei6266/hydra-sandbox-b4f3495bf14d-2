@@ -62,7 +62,7 @@ permissions:
 jobs:
   bigdl-llm-finetune-lora-cpu:
     if: ${{ github.event.inputs.artifact == 'bigdl-llm-finetune-lora-cpu' || github.event.inputs.artifact == 'all' }}
-    runs-on: [self-hosted, Shire]
+    runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -89,7 +89,7 @@ jobs:
 
   bigdl-llm-finetune-qlora-cpu:
     if: ${{ github.event.inputs.artifact == 'bigdl-llm-finetune-qlora-cpu' || github.event.inputs.artifact == 'all' }}
-    runs-on: [self-hosted, Shire]
+    runs-on: ubuntu-latest
 
     steps:
       - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -116,7 +116,7 @@ jobs:
 
   bigdl-llm-finetune-qlora-xpu:
     if: ${{ github.event.inputs.artifact == 'bigdl-llm-finetune-qlora-xpu' || github.event.inputs.artifact == 'all' }}
-    runs-on: [self-hosted, Shire]
+    runs-on: ubuntu-latest
     
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -143,7 +143,7 @@ jobs:
 
   bigdl-llm-xpu:
     if: ${{ github.event.inputs.artifact == 'bigdl-llm-xpu' || github.event.inputs.artifact == 'all' }}
-    runs-on: [self-hosted, Shire]
+    runs-on: ubuntu-latest
     
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -170,7 +170,7 @@ jobs:
 
   bigdl-llm-cpu:
     if: ${{ github.event.inputs.artifact == 'bigdl-llm-cpu' || github.event.inputs.artifact == 'all' }}
-    runs-on: [self-hosted, Shire]
+    runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -197,7 +197,7 @@ jobs:
 
   bigdl-llm-serving-xpu:
     if: ${{ github.event.inputs.artifact == 'bigdl-llm-serving-xpu' || github.event.inputs.artifact == 'all' }}
-    runs-on: [self-hosted, Shire]
+    runs-on: ubuntu-latest
     
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -224,7 +224,7 @@ jobs:
 
   bigdl-llm-serving-cpu:
     if: ${{ github.event.inputs.artifact == 'bigdl-llm-serving-cpu' || github.event.inputs.artifact == 'all' }}
-    runs-on: [self-hosted, Shire]
+    runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
     - name: docker login
@@ -250,7 +250,7 @@ jobs:
 
   bigdl-ppml-gramine-base:
     if: ${{ github.event.inputs.artifact == 'bigdl-ppml-gramine-base' || github.event.inputs.artifact == 'all' }}
-    runs-on: [self-hosted, Shire]
+    runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -278,7 +278,7 @@ jobs:
 
   bigdl-ppml-trusted-bigdl-llm-gramine-base:
     if: ${{ github.event.inputs.artifact == 'bigdl-ppml-trusted-bigdl-llm-gramine-base' || github.event.inputs.artifact == 'all' }}
-    runs-on: [self-hosted, Shire]
+    runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
     - name: docker login
@@ -308,7 +308,7 @@ jobs:
 
   bigdl-ppml-trusted-bigdl-llm-gramine-ref:
     if: ${{ github.event.inputs.artifact == 'bigdl-ppml-trusted-bigdl-llm-gramine-ref' || github.event.inputs.artifact == 'all' }}
-    runs-on: [self-hosted, Shire]
+    runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
     - name: docker login
@@ -339,7 +339,7 @@ jobs:
 
   bigdl-ppml-trusted-deep-learning-gramine-base:
     if: ${{ github.event.inputs.artifact == 'bigdl-ppml-trusted-deep-learning-gramine-base' || github.event.inputs.artifact == 'all' }}
-    runs-on: [self-hosted, Shire]
+    runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
     - name: docker login
@@ -370,7 +370,7 @@ jobs:
 
   bigdl-ppml-trusted-deep-learning-gramine-ref:
     if: ${{ github.event.inputs.artifact == 'bigdl-ppml-trusted-deep-learning-gramine-ref' || github.event.inputs.artifact == 'all' }}
-    runs-on: [self-hosted, Shire]
+    runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
     - name: docker login
@@ -402,7 +402,7 @@ jobs:
         sudo docker rmi -f ${image}:${TAG} 10.239.45.10/arda/${image}:${TAG}
   bigdl-ppml-trusted-dl-serving-gramine-base:
     if: ${{ github.event.inputs.artifact == 'bigdl-ppml-trusted-dl-serving-gramine-base' || github.event.inputs.artifact == 'all' }}
-    runs-on: [self-hosted, Shire]
+    runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
     - name: docker login
@@ -430,7 +430,7 @@ jobs:
         sudo docker rmi -f ${image}:${TAG} 10.239.45.10/arda/${image}:${TAG}
   bigdl-ppml-trusted-dl-serving-gramine-ref:
     if: ${{ github.event.inputs.artifact == 'bigdl-ppml-trusted-dl-serving-gramine-ref' || github.event.inputs.artifact == 'all' }}
-    runs-on: [self-hosted, Shire]
+    runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
     - name: docker login
@@ -461,7 +461,7 @@ jobs:
         sudo docker rmi -f ${image}:${TAG} 10.239.45.10/arda/${image}:${TAG}
   bigdl-ppml-trusted-big-data-ml-python-gramine:
     if: ${{ github.event.inputs.artifact == 'bigdl-ppml-trusted-big-data-ml-python-gramine' || github.event.inputs.artifact == 'all' }}
-    runs-on: [self-hosted, Shire]
+    runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -602,7 +602,7 @@ jobs:
         
   bigdl-ppml-trusted-big-data-ml-python-gramine-noattest:
     if: ${{ github.event.inputs.artifact == 'bigdl-ppml-trusted-big-data-ml-python-gramine-noattest' || github.event.inputs.artifact == 'all' }}
-    runs-on: [self-hosted, Shire]
+    runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -725,7 +725,7 @@ jobs:
 
   bigdl-ppml-trusted-big-data-ml-python-graphene:
     if: ${{ github.event.inputs.artifact == 'bigdl-ppml-trusted-big-data-ml-python-graphene' || github.event.inputs.artifact == 'all' }}
-    runs-on: [self-hosted, Shire]
+    runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -759,7 +759,7 @@ jobs:
 
   bigdl-ppml-trusted-llm-fastchat-occlum:
     if: ${{ github.event.inputs.artifact == 'bigdl-ppml-trusted-llm-fastchat-occlum' || github.event.inputs.artifact == 'all' }}
-    runs-on: [self-hosted, Shire]
+    runs-on: ubuntu-latest
 
     steps:
       - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -793,7 +793,7 @@ jobs:
     
   bigdl-ppml-trusted-big-data-ml-scala-occlum:
     if: ${{ github.event.inputs.artifact == 'bigdl-ppml-trusted-big-data-ml-scala-occlum' || github.event.inputs.artifact == 'all' }}
-    runs-on: [self-hosted, Shire]
+    runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -828,7 +828,7 @@ jobs:
 
   bigdl-ppml-trusted-big-data-ml-scala-occlum-production:
     if: ${{ github.event.inputs.artifact == 'bigdl-ppml-trusted-big-data-ml-scala-occlum-production' || github.event.inputs.artifact == 'all' }}
-    runs-on: [ self-hosted, Shire ]
+    runs-on: ubuntu-latest
 
     steps:
       - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -874,7 +874,7 @@ jobs:
 
   bigdl-ppml-trusted-big-data-ml-scala-occlum-production-customer:
     if: ${{ github.event.inputs.artifact == 'bigdl-ppml-trusted-big-data-ml-scala-occlum-production-customer' || github.event.inputs.artifact == 'all' }}
-    runs-on: [ self-hosted, Shire ]
+    runs-on: ubuntu-latest
 
     steps:
       - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -913,7 +913,7 @@ jobs:
 
   bigdl-ppml-trusted-realtime-ml-scala-graphene:
     if: ${{ github.event.inputs.artifact == 'bigdl-ppml-trusted-realtime-ml-scala-graphene' || github.event.inputs.artifact == 'all' }}
-    runs-on: [self-hosted, Shire]
+    runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -948,7 +948,7 @@ jobs:
 
   bigdl-ppml-trusted-bigdl-llm-serving-tdx:
     if: ${{ github.event.inputs.artifact == 'bigdl-ppml-trusted-bigdl-llm-serving-tdx' || github.event.inputs.artifact == 'all' }}
-    runs-on: [self-hosted, Shire]
+    runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
     - name: docker login
@@ -979,7 +979,7 @@ jobs:
 
   bigdl-ppml-trusted-bigdl-llm-tdx:
     if: ${{ github.event.inputs.artifact == 'bigdl-ppml-trusted-bigdl-llm-tdx' || github.event.inputs.artifact == 'all' }}
-    runs-on: [self-hosted, Shire]
+    runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
     - name: docker login
@@ -1005,7 +1005,7 @@ jobs:
 
   bigdl-ppml-trusted-realtime-ml-scala-occlum:
     if: ${{ github.event.inputs.artifact == 'bigdl-ppml-trusted-realtime-ml-scala-occlum' || github.event.inputs.artifact == 'all' }}
-    runs-on: [self-hosted, Shire]
+    runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -1040,7 +1040,7 @@ jobs:
 
   bigdl-ppml-kmsutil:
     if: ${{ github.event.inputs.artifact == 'bigdl-ppml-kmsutil' || github.event.inputs.artifact == 'all' }}
-    runs-on: [self-hosted, Shire]
+    runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -1065,7 +1065,7 @@ jobs:
 
   bigdl-attestation-service:
     if: ${{ github.event.inputs.artifact == 'bigdl-attestation-service' || github.event.inputs.artifact == 'all' }}
-    runs-on: [self-hosted, Shire]
+    runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -1113,7 +1113,7 @@ jobs:
 
   bigdl-ppml-pccs:
     if: ${{ github.event.inputs.artifact == 'bigdl-ppml-pccs' || github.event.inputs.artifact == 'all' }}
-    runs-on: [self-hosted, Shire]
+    runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -1136,7 +1136,7 @@ jobs:
 
   bigdl-ppml-trusted-python-toolkit-base:
     if: ${{ github.event.inputs.artifact == 'bigdl-ppml-trusted-python-toolkit-base' || github.event.inputs.artifact == 'all' }}
-    runs-on: [self-hosted, Shire]
+    runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
     - name: docker login
@@ -1164,7 +1164,7 @@ jobs:
 
   bigdl-ppml-trusted-python-toolkit-ref:
     if: ${{ github.event.inputs.artifact == 'bigdl-ppml-trusted-python-toolkit-ref' || github.event.inputs.artifact == 'all' }}
-    runs-on: [self-hosted, Shire]
+    runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
       with:
@@ -1197,7 +1197,7 @@ jobs:
 
   bigdl-ppml-trusted-bigdata-gramine:
     if: ${{ github.event.inputs.artifact == 'bigdl-ppml-trusted-bigdata-gramine' || github.event.inputs.artifact == 'all' }}
-    runs-on: [self-hosted, Shire]
+    runs-on: ubuntu-latest
     
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -1380,7 +1380,7 @@ jobs:
 
   bigdl-ppml-trusted-machine-learning-base:
     if: ${{ github.event.inputs.artifact == 'bigdl-ppml-trusted-machine-learning-base' || github.event.inputs.artifact == 'all' }}
-    runs-on: [self-hosted, Shire]
+    runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
       with:
@@ -1418,7 +1418,7 @@ jobs:
 
   bigdl-ppml-trusted-machine-learning-ref:
     if: ${{ github.event.inputs.artifact == 'bigdl-ppml-trusted-machine-learning-ref' || github.event.inputs.artifact == 'all' }}
-    runs-on: [self-hosted, Shire]
+    runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
       with:
@@ -1556,7 +1556,7 @@ jobs:
 
   bigdl-kms-base:
     if: ${{ github.event.inputs.artifact == 'bigdl-kms-base' || github.event.inputs.artifact == 'all' }}
-    runs-on: [self-hosted, Shire]
+    runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
       with:
@@ -1585,7 +1585,7 @@ jobs:
 
   bigdl-kms-reference:
     if: ${{ github.event.inputs.artifact == 'bigdl-kms-reference' || github.event.inputs.artifact == 'all' }}
-    runs-on: [self-hosted, Shire]
+    runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
       with:
@@ -1615,7 +1615,7 @@ jobs:
 
   bigdl-ppml-trusted-big-data:
     if: ${{ github.event.inputs.artifact == 'bigdl-ppml-trusted-big-data' || github.event.inputs.artifact == 'all' }}
-    runs-on: [self-hosted, Shire]
+    runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -1642,7 +1642,7 @@ jobs:
 
   bigdl-ppml-trusted-deep-learning:
     if: ${{ github.event.inputs.artifact == 'bigdl-ppml-trusted-deep-learning' || github.event.inputs.artifact == 'all' }}
-    runs-on: [self-hosted, Shire]
+    runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3

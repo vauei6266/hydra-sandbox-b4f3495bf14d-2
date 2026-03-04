@@ -12,7 +12,7 @@ jobs:
   llm-cpp-build:
     uses: ./.github/workflows/llm-binary-build.yml
   bigdl-release-python-pypi:
-    runs-on: [self-hosted, ubuntu-20.04-lts, Bree]
+    runs-on: ubuntu-latest
     # if: ${{ github.actor == 'Le-Zheng' }}
     needs: llm-cpp-build
     steps:

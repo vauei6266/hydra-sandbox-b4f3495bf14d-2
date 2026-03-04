@@ -23,7 +23,7 @@ on:
 # A workflow run is made up of one or more jobs that can run sequentially or in parallel
 jobs:
   chronos-howto-guides-test:
-    runs-on: [ self-hosted, Gondolin, ubuntu-20.04-lts ]
+    runs-on: ubuntu-latest
     strategy:
       fail-fast: false
       matrix:
@@ -78,7 +78,7 @@ jobs:
           conda remove -n chronos-howto-env -y --all
 
   chronos-benchmark-tool-test:
-    runs-on: [ self-hosted, Gondolin, ubuntu-20.04-lts ]
+    runs-on: ubuntu-latest
     strategy:
       fail-fast: false
       matrix:

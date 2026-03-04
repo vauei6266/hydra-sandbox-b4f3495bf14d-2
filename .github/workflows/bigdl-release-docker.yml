@@ -18,7 +18,7 @@ permissions:
 jobs:
 
   docker-build-bigdl:
-    runs-on: [self-hosted, Shire]
+    runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3

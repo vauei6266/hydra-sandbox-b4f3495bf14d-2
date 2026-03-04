@@ -34,7 +34,7 @@ jobs:
 
   scala-build:
     if: ${{ github.event.schedule || github.event.inputs.artifact == 'scala-build' || github.event.inputs.artifact == 'docker-bigdl-build' || github.event.inputs.artifact == 'all' }}
-    runs-on: [self-hosted, Bree]
+    runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -180,7 +180,7 @@ jobs:
   docker-build-bigdl:
     needs: scala-build
     if: ${{ github.event.schedule || github.event.inputs.artifact == 'docker-bigdl-build' || github.event.inputs.artifact == 'all' }} 
-    runs-on: [self-hosted, Shire]
+    runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -313,7 +313,7 @@ jobs:
   python-build:
     # python build can only be published once a day, please do not publish it manually
     if: ${{ github.event.schedule || github.event.inputs.artifact == 'all'}} 
-    runs-on: [self-hosted, Bree]
+    runs-on: ubuntu-latest
     needs: llm-cpp-build
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -365,7 +365,7 @@ jobs:
 
   python-sourceforge-build:
     if: ${{ github.event.schedule || github.event.inputs.artifact == 'python-sourceforge-build' || github.event.inputs.artifact == 'all' }} 
-    runs-on: [self-hosted, Bree]
+    runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3

@@ -38,7 +38,7 @@ jobs:
           - os: ubuntu-20.04-lts
             instruction: avx512
             python-version: "3.9"
-    runs-on: [self-hosted, llm, "${{matrix.instruction}}", "${{matrix.os}}"]
+    runs-on: ubuntu-latest
     env:
       ANALYTICS_ZOO_ROOT: ${{ github.workspace }}
     steps:

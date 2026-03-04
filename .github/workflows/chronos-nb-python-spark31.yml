@@ -20,7 +20,7 @@ env:
 # A workflow run is made up of one or more jobs that can run sequentially or in parallel
 jobs:
   chronos-NB-pytorch-test:
-    runs-on: [ self-hosted, Gondolin, ubuntu-20.04-lts ]
+    runs-on: ubuntu-latest
     strategy:
       fail-fast: false
       matrix:
@@ -76,7 +76,7 @@ jobs:
           runner-hosted-on: 'Shanghai'
 
   chronos-NB-pytorch-inference-test:
-    runs-on: [ self-hosted, Gondolin, ubuntu-20.04-lts ]
+    runs-on: ubuntu-latest
     strategy:
       fail-fast: false
       matrix:
@@ -131,7 +131,7 @@ jobs:
           runner-hosted-on: 'Shanghai'
 
   chronos-NB-pytorch-inference-automl-test:
-    runs-on: [ self-hosted, Gondolin, ubuntu-20.04-lts ]
+    runs-on: ubuntu-latest
     strategy:
       fail-fast: false
       matrix:
@@ -186,7 +186,7 @@ jobs:
           runner-hosted-on: 'Shanghai'
 
   chronos-NB-pytorch-inference-automl-distributed-test:
-    runs-on: [ self-hosted, Gondolin, ubuntu-20.04-lts ]
+    runs-on: ubuntu-latest
     strategy:
       fail-fast: false
       matrix:
@@ -244,7 +244,7 @@ jobs:
           runner-hosted-on: 'Shanghai'
 
   chronos-NB-tensorflow-inference-automl-distributed-test:
-    runs-on: [ self-hosted, Gondolin, ubuntu-20.04-lts ]
+    runs-on: ubuntu-latest
     strategy:
       fail-fast: false
       matrix:

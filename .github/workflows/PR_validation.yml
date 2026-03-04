@@ -61,7 +61,7 @@ permissions:
 jobs:
   changes:
     name: Paths filter
-    runs-on: [self-hosted, Gondolin, ubuntu-20.04-lts]
+    runs-on: ubuntu-latest
     outputs:
       friesian-pytest: ${{ steps.filter.outputs.friesian-pytest }}
       friesian-example: ${{ steps.filter.outputs.friesian-example }}
@@ -165,7 +165,7 @@ jobs:
   Friesian-Scala-UT:
     needs: changes
     if: ${{ needs.changes.outputs.friesian-pytest == 'true' }}
-    runs-on: [ self-hosted, ubuntu-20.04-lts, CLX, AVX512, Ettenmoors ]
+    runs-on: ubuntu-latest
 
     steps:
       - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -179,7 +179,7 @@ jobs:
   Dllib-Scala-UT:
     needs: changes
     if: ${{ needs.changes.outputs.dllib == 'true' }}
-    runs-on: [ self-hosted, Gondolin, ubuntu-20.04-lts ]
+    runs-on: ubuntu-latest
 
     steps:
       - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -193,7 +193,7 @@ jobs:
   PPML-Scala-UT:
     needs: changes
     if: ${{ needs.changes.outputs.ppml == 'true' }}
-    runs-on: [ self-hosted, Gondolin, ubuntu-20.04-lts ]
+    runs-on: ubuntu-latest
 
     steps:
       - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -207,7 +207,7 @@ jobs:
   Orca-Basic-Py37-Spark3:
     needs: changes
     if: ${{ needs.changes.outputs.orca-pytest == 'true' }}
-    runs-on: [ self-hosted, Gondolin, ubuntu-20.04-lts ]
+    runs-on: ubuntu-latest
         
     steps:
       - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -226,7 +226,7 @@ jobs:
   Orca-Basic-PyTorch-Py37-Spark3:
     needs: changes
     if: ${{ needs.changes.outputs.orca-pytest == 'true' }}
-    runs-on: [ self-hosted, Gondolin, ubuntu-20.04-lts ]
+    runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -245,7 +245,7 @@ jobs:
   Orca-Basic-Tf2-Py37-Spark3:
     needs: changes
     if: ${{ needs.changes.outputs.orca-pytest == 'true' }}
-    runs-on: [ self-hosted, Gondolin, ubuntu-20.04-lts ]
+    runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -264,7 +264,7 @@ jobs:
   Orca-Basic-Tf2-V12-Spark3:
     needs: changes
     if: ${{ needs.changes.outputs.orca-pytest == 'true' }}
-    runs-on: [ self-hosted, Gondolin, ubuntu-20.04-lts ]
+    runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -283,7 +283,7 @@ jobs:
   Orca-Pytest-Py37-Spark3-Tf1:
     needs: changes
     if: ${{ needs.changes.outputs.orca-pytest == 'true' }}
-    runs-on: [self-hosted, Gondolin, ubuntu-20.04-lts]
+    runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -302,7 +302,7 @@ jobs:
   Orca-Pytest-Ray-Py37-Spark3:
     needs: changes
     if: ${{ needs.changes.outputs.orca-pytest == 'true' }}
-    runs-on: [self-hosted, Gondolin, ubuntu-20.04-lts]
+    runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -321,7 +321,7 @@ jobs:
   Orca-Pytest-Ray-TF2-V12-Spark3:
     needs: changes
     if: ${{ needs.changes.outputs.orca-pytest == 'true' }}
-    runs-on: [self-hosted, Gondolin, ubuntu-20.04-lts]
+    runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -340,7 +340,7 @@ jobs:
   Orca-Pytest-AutoML-Py37-Spark3:
     needs: changes
     if: ${{ needs.changes.outputs.orca-pytest == 'true' }}
-    runs-on: [self-hosted, Gondolin, ubuntu-20.04-lts]
+    runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -359,7 +359,7 @@ jobs:
   Orca-Pytest-Ray-Ctx-Py37-Spark3:
     needs: changes
     if: ${{ needs.changes.outputs.orca-pytest == 'true' }}
-    runs-on: [self-hosted, Gondolin-Ctx]
+    runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -374,7 +374,7 @@ jobs:
   Orca-Pytest-Openvino-Py37-Spark3:
     needs: changes
     if: ${{ needs.changes.outputs.orca-pytest-openvino == 'true' }}
-    runs-on: [self-hosted, Gondolin, ubuntu-20.04-lts]
+    runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -393,7 +393,7 @@ jobs:
   Orca-Tutorial-Notebook-Xshards-Py37-Spark3:
     needs: changes
     if: ${{ needs.changes.outputs.orca-tutorial == 'true' }}
-    runs-on: [ self-hosted, Gondolin, ubuntu-20.04-lts ]
+    runs-on: ubuntu-latest
 
     steps:
       - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -412,7 +412,7 @@ jobs:
   Orca-Tutorial-Notebook-Xshards-Image-Py37-Spark3:
     needs: changes
     if: ${{ needs.changes.outputs.orca-tutorial == 'true' }}
-    runs-on: [ self-hosted, Gondolin, ubuntu-20.04-lts ]
+    runs-on: ubuntu-latest
 
     steps:
       - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -431,7 +431,7 @@ jobs:
   Orca-Tutorial-NCF-Ray-Py37-Spark3:
     needs: changes
     if: ${{ needs.changes.outputs.orca-tutorial == 'true' }}
-    runs-on: [self-hosted, Gondolin, ubuntu-20.04-lts]
+    runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -450,7 +450,7 @@ jobs:
   Orca-Tutorial-NCF-Py37-Spark3:
     needs: changes
     if: ${{ needs.changes.outputs.orca-tutorial == 'true' }}
-    runs-on: [self-hosted, Gondolin, ubuntu-20.04-lts]
+    runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -469,7 +469,7 @@ jobs:
   PPML-Python-UT-Spark3:
     needs: changes
     if: ${{ needs.changes.outputs.ppml == 'true' }}
-    runs-on: [ self-hosted, Gondolin, ubuntu-20.04-lts ]
+    runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -488,7 +488,7 @@ jobs:
   Friesian-Python-Py37-Spark3:
     needs: changes
     if: ${{ needs.changes.outputs.friesian-pytest == 'true' }}
-    runs-on: [self-hosted, Gondolin, ubuntu-20.04-lts]
+    runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -507,7 +507,7 @@ jobs:
   Friesian-Python-Py37-Spark3-Pip:
     needs: changes
     if: ${{ needs.changes.outputs.friesian-pytest == 'true' }}
-    runs-on: [self-hosted, Gondolin, ubuntu-20.04-lts]
+    runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -526,7 +526,7 @@ jobs:
   Friesian-Python-ExampleTest-Feature-Tf1-Py37-Spark3:
     needs: changes
     if: ${{ needs.changes.outputs.friesian-example == 'true' }}
-    runs-on: [self-hosted, Gondolin, ubuntu-20.04-lts]
+    runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -545,7 +545,7 @@ jobs:
   Friesian-Python-ExampleTest-Feature-Tf1-Pip-Py37-Spark3:
     needs: changes
     if: ${{ needs.changes.outputs.friesian-example == 'true' }}
-    runs-on: [self-hosted, Gondolin, ubuntu-20.04-lts]
+    runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -564,7 +564,7 @@ jobs:
   Friesian-Python-ExampleTest-Tf2-Py37-Spark3:
     needs: changes
     if: ${{ needs.changes.outputs.friesian-example == 'true' }}
-    runs-on: [self-hosted, Gondolin, ubuntu-20.04-lts]
+    runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -583,7 +583,7 @@ jobs:
   Friesian-Python-ExampleTest-Tf2-Pip-Py37-Spark3:
     needs: changes
     if: ${{ needs.changes.outputs.friesian-example == 'true' }}
-    runs-on: [self-hosted, Gondolin, ubuntu-20.04-lts]
+    runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3

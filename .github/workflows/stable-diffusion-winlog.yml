@@ -12,7 +12,7 @@ on:
 
 jobs:
   stable-diffusion-win:
-    runs-on: [self-hosted, Gondolin, ubuntu-20.04-lts]
+    runs-on: ubuntu-latest
     steps:
       - name: Download log
         run: |

@@ -29,7 +29,7 @@ on:
 
 jobs:
   Chronos-example:
-    runs-on: [ self-hosted, Gondolin, ubuntu-20.04-lts ]
+    runs-on: ubuntu-latest
     strategy:
       fail-fast: false
       matrix:

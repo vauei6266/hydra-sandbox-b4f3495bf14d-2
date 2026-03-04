@@ -27,7 +27,7 @@ on:
 jobs:
   build:
 
-    runs-on: [self-hosted, Gondolin, ubuntu-20.04-lts]
+    runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
@@ -39,7 +39,7 @@ jobs:
         #server-id: github # Value of the distributionManagement/repository/id field of the pom.xml
         settings-path: ${{ github.workspace }} # location for the settings.xml file
     #pls use cache only on github owned runners 
-    #- uses: actions/cache@v2
+    #- uses: actions/cache@v4
        #with:
         #path: ~/.m2/repository
         #key: maven-${{ hashFiles('**/pom.xml') }}

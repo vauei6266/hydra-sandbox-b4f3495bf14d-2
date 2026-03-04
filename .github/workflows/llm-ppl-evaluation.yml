@@ -177,7 +177,7 @@ jobs:
           --language ${LANGUAGE} \
           --output_path results
 
-      - uses: actions/upload-artifact@v3
+      - uses: actions/upload-artifact@v4
         with:
           name: ppl_results
           path:
@@ -224,7 +224,7 @@ jobs:
   llm-ppl-html:
     if: ${{github.event_name == 'schedule' || github.event_name == 'pull_request'}}
     needs: [llm-ppl-evaluation]
-    runs-on: ["self-hosted", "llm", "accuracy1", "accuracy-nightly"]
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # actions/checkout@v3
       - name: Set up Python 3.9
